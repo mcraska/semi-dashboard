@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "title": "Semiconductor Industry Dashboard (v2)",
- "generatedAt": "2026-12-04T20:06:17Z",
+ "generatedAt": "2026-12-08T00:59:00Z",
  "generatedBy": "scripts/refresh.py",
  "staleDays": {
   "daily": 4,
@@ -16,30 +16,30 @@
   {
    "id": "fy_projection",
    "title": "2026 Semi Sales (projection)",
-   "display": ">$1.6T",
+   "display": ">$2.6T",
    "sub": "SIA statement, Aug release · WSTS Spring fcst $1.5T · Deloitte $975B superseded",
    "src": {
     "label": "SIA",
-    "url": "https://www.semiconductors.org/year-to-date-global-semiconductor-sales-top-1-trillion-through-august/",
+    "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-5-9-month-to-month-in-october/",
     "tag": "Confirmed",
-    "asOf": "2026-10-05",
+    "asOf": "2026-12-04",
     "cadence": "monthly"
    }
   },
   {
    "id": "sia_latest",
-   "title": "Sep 2026 Global Sales",
-   "display": "$172.6B",
+   "title": "Oct 2026 Global Sales",
+   "display": "$182.7B",
    "sub": "SIA/WSTS 3-mo moving avg",
    "src": {
     "label": "SIA",
-    "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-24-1-from-q2-2026-to-q3-2026/",
+    "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-5-9-month-to-month-in-october/",
     "tag": "Confirmed",
-    "asOf": "2026-11-03",
+    "asOf": "2026-12-04",
     "cadence": "monthly"
    },
-   "mom": 8.1,
-   "yoy": 146.8
+   "mom": 5.9,
+   "yoy": 149.9
   },
   {
    "id": "foundry2",
@@ -144,6 +144,14 @@
     "yoyPct": 146.8,
     "release": "2026-11-03",
     "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-24-1-from-q2-2026-to-q3-2026/"
+   },
+   {
+    "period": "2026-10",
+    "valueB": 182.7,
+    "firstPrintB": 182.7,
+    "yoyPct": 149.9,
+    "release": "2026-12-04",
+    "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-5-9-month-to-month-in-october/"
    }
   ],
   "note": "WSTS 3-month moving average. valueB = latest value SIA has stated (later releases revise prior month).",
@@ -151,7 +159,7 @@
    "label": "SIA monthly release",
    "url": "https://www.semiconductors.org/news-events/latest-news/",
    "tag": "Confirmed",
-   "asOf": "2026-11-03",
+   "asOf": "2026-12-04",
    "cadence": "monthly"
   }
  },
@@ -300,7 +308,7 @@
    "label": "FRED PCU3344133441",
    "url": "https://fred.stlouisfed.org/series/PCU3344133441",
    "tag": "Confirmed",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-07",
    "cadence": "monthly",
    "note": "Pulled via fredgraph.csv; PPI is revised ~4 months after first print."
   }
@@ -452,13 +460,13 @@
    "group": "Memory",
    "id": "dram_spot",
    "label": "DRAM spot · DDR5 16Gb 4800/5600",
-   "value": "$57.83",
-   "sub": "session avg, ▼0.80%",
+   "value": "$57.10",
+   "sub": "session avg, ▼1.27%",
    "src": {
     "label": "TrendForce DRAMeXchange",
     "url": "https://www.trendforce.com/price/dram/dram_spot",
     "tag": "Reported",
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-07",
     "cadence": "daily"
    }
   },
@@ -481,13 +489,13 @@
    "group": "Memory",
    "id": "nand_spot",
    "label": "NAND wafer spot · 512Gb TLC",
-   "value": "$13.786",
-   "sub": "session avg, ▼3.18%",
+   "value": "$12.659",
+   "sub": "session avg, ▼8.18%",
    "src": {
     "label": "TrendForce",
     "url": "https://www.trendforce.com/price/flash/flash_spot",
     "tag": "Reported",
-    "asOf": "2026-11-23",
+    "asOf": "2026-11-30",
     "cadence": "weekly"
    }
   },
@@ -823,7 +831,7 @@
     "label": "FRED PCU3344133441",
     "url": "https://fred.stlouisfed.org/series/PCU3344133441",
     "tag": "Rule",
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-07",
     "cadence": "monthly",
     "note": "Rule: <5% low, ≥15% high"
    }
@@ -834,7 +842,7 @@
    "mode": "rule",
    "level": "high",
    "value": "Hot",
-   "note": "SIA +146.8% YoY (2026-09, $172.6B)",
+   "note": "SIA +149.9% YoY (2026-10, $182.7B)",
    "prev": {
     "level": "low",
     "value": "Strong",
@@ -843,9 +851,9 @@
    "changed": "2026-10-17",
    "src": {
     "label": "SIA monthly release",
-    "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-24-1-from-q2-2026-to-q3-2026/",
+    "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-5-9-month-to-month-in-october/",
     "tag": "Rule",
-    "asOf": "2026-11-03",
+    "asOf": "2026-12-04",
     "cadence": "monthly",
     "note": "Rule: <15% low, ≥40% high"
    }
@@ -923,121 +931,121 @@
  ],
  "quotes": {
   "NVDA": {
-   "price": 137.83,
-   "chg": -12.74,
-   "pct": -8.46,
-   "mcap": "3.322T",
-   "asOf": "2026-12-04T15:06:18.826-0500",
+   "price": 130.87,
+   "chg": -7.94,
+   "pct": -5.72,
+   "mcap": "3.154T",
+   "asOf": "2026-12-07T16:00:00.000-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/NVDA",
     "tag": "Reported",
-    "asOf": "2026-12-04T15:06:18.826-0500",
+    "asOf": "2026-12-07T16:00:00.000-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
   },
   "AMD": {
-   "price": 449.45,
-   "chg": -40.98,
-   "pct": -8.36,
-   "mcap": "737.137B",
-   "asOf": "2026-12-04T15:06:19.011-0500",
+   "price": 428.69,
+   "chg": -22.45,
+   "pct": -4.98,
+   "mcap": "703.089B",
+   "asOf": "2026-12-07T16:00:00.000-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/AMD",
     "tag": "Reported",
-    "asOf": "2026-12-04T15:06:19.011-0500",
+    "asOf": "2026-12-07T16:00:00.000-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
   },
   "INTC": {
-   "price": 59.06,
-   "chg": -4.0,
-   "pct": -6.34,
-   "mcap": "313.904B",
-   "asOf": "2026-12-04T15:06:18.990-0500",
+   "price": 55.64,
+   "chg": -2.87,
+   "pct": -4.91,
+   "mcap": "295.727B",
+   "asOf": "2026-12-07T16:15:00.000-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/INTC",
     "tag": "Reported",
-    "asOf": "2026-12-04T15:06:18.990-0500",
+    "asOf": "2026-12-07T16:15:00.000-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
   },
   "TSM": {
-   "price": 358.2,
-   "chg": -17.85,
-   "pct": -4.75,
-   "mcap": "1.858T",
-   "asOf": "2026-12-04T15:06:18.505-0500",
+   "price": 340.8,
+   "chg": -17.61,
+   "pct": -4.91,
+   "mcap": "1.768T",
+   "asOf": "2026-12-07T16:10:00.000-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/TSM",
     "tag": "Reported",
-    "asOf": "2026-12-04T15:06:18.505-0500",
+    "asOf": "2026-12-07T16:10:00.000-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
   },
   "ASML": {
-   "price": 1325.02,
-   "chg": -43.2,
-   "pct": -3.16,
-   "mcap": "514.302B",
-   "asOf": "2026-12-04T15:06:18.204-0500",
+   "price": 1333.57,
+   "chg": 10.22,
+   "pct": 0.77,
+   "mcap": "517.622B",
+   "asOf": "2026-12-07T16:00:00.000-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/ASML",
     "tag": "Reported",
-    "asOf": "2026-12-04T15:06:18.204-0500",
+    "asOf": "2026-12-07T16:00:00.000-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
   },
   "MU": {
-   "price": 729.38,
-   "chg": -31.72,
-   "pct": -4.17,
-   "mcap": "934.288B",
-   "asOf": "2026-12-04T15:06:18.993-0500",
+   "price": 678.12,
+   "chg": -48.96,
+   "pct": -6.73,
+   "mcap": "868.627B",
+   "asOf": "2026-12-07T16:15:00.000-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/MU",
     "tag": "Reported",
-    "asOf": "2026-12-04T15:06:18.993-0500",
+    "asOf": "2026-12-07T16:15:00.000-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
   },
   "SOXX": {
-   "price": 137.96,
-   "chg": -9.34,
-   "pct": -6.34,
+   "price": 131.86,
+   "chg": -5.74,
+   "pct": -4.17,
    "mcap": null,
-   "asOf": "2026-12-04T15:06:18.408-0500",
+   "asOf": "2026-12-07T16:15:00.000-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/SOXX",
     "tag": "Reported",
-    "asOf": "2026-12-04T15:06:18.408-0500",
+    "asOf": "2026-12-07T16:15:00.000-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
   },
   "CRWV": {
-   "price": 47.65,
-   "chg": -6.97,
-   "pct": -12.76,
-   "mcap": "26.499B",
-   "asOf": "2026-12-04T15:06:18.248-0500",
+   "price": 45.23,
+   "chg": -2.71,
+   "pct": -5.65,
+   "mcap": "25.154B",
+   "asOf": "2026-12-07T16:00:00.000-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/CRWV",
     "tag": "Reported",
-    "asOf": "2026-12-04T15:06:18.248-0500",
+    "asOf": "2026-12-07T16:00:00.000-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
@@ -1065,66 +1073,66 @@
    "source": "FRED",
    "status": "ok",
    "detail": "PCU3344133441 through 2026-10 = 78.547",
-   "at": "2026-12-04T20:06:17Z"
+   "at": "2026-12-08T00:59:00Z"
   },
   {
    "source": "SIA",
    "status": "ok",
-   "detail": "latest 2026-09 $172.6B; no new release",
-   "at": "2026-12-04T20:06:17Z"
+   "detail": "latest 2026-10 $182.7B; added ['2026-10']",
+   "at": "2026-12-08T00:59:00Z"
   },
   {
    "source": "TSMC",
    "status": "ok",
    "detail": "EDGAR 6-K latest 2026-10",
-   "at": "2026-12-04T20:06:17Z"
+   "at": "2026-12-08T00:59:00Z"
   },
   {
    "source": "Quotes",
    "status": "ok",
    "detail": "8/8 updated",
-   "at": "2026-12-04T20:06:17Z"
+   "at": "2026-12-08T00:59:00Z"
   },
   {
    "source": "PCDS",
    "status": "ok",
    "detail": "sources older (2026-09-21) than stored 2026-10-09; kept",
-   "at": "2026-12-04T20:06:17Z"
+   "at": "2026-12-08T00:59:00Z"
   },
   {
    "source": "Capex/EDGAR",
    "status": "ok",
    "detail": "4/4 companies",
-   "at": "2026-12-04T20:06:17Z"
+   "at": "2026-12-08T00:59:00Z"
   },
   {
    "source": "SOXX AUM",
    "status": "ok",
-   "detail": "$39.75B as of 2026-12-03",
-   "at": "2026-12-04T20:06:17Z"
+   "detail": "$35.71B as of 2026-12-07",
+   "at": "2026-12-08T00:59:00Z"
   },
   {
    "source": "TW orders",
    "status": "fail",
    "detail": "<HTTPError 403: 'Forbidden'>",
-   "at": "2026-12-04T20:06:17Z"
+   "at": "2026-12-08T00:59:00Z"
   },
   {
    "source": "TrendForce",
    "status": "ok",
    "detail": "3/3 cells",
-   "at": "2026-12-04T20:06:17Z"
+   "at": "2026-12-08T00:59:00Z"
   }
  ],
  "aum": {
   "SOXX": {
-   "valueB": 39.75,
-   "asOf": "2026-12-03",
+   "valueB": 35.71,
+   "asOf": "2026-12-07",
    "src": {
     "label": "iShares SOXX fund page",
     "url": "https://www.ishares.com/us/products/239705/ishares-phlx-semiconductor-etf",
     "tag": "Confirmed",
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-07",
     "cadence": "daily",
     "note": "Net assets of fund"
    }
