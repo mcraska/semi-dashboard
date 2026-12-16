@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "title": "Semiconductor Industry Dashboard (v2)",
- "generatedAt": "2026-12-16T05:24:53Z",
+ "generatedAt": "2026-12-16T20:36:44Z",
  "generatedBy": "scripts/refresh.py",
  "staleDays": {
   "daily": 4,
@@ -942,121 +942,121 @@
  ],
  "quotes": {
   "NVDA": {
-   "price": 119.22,
-   "chg": -4.4,
-   "pct": -3.56,
-   "mcap": "2.861T",
-   "asOf": "2026-12-15",
+   "price": 123.65,
+   "chg": 4.43,
+   "pct": 3.72,
+   "mcap": "2.968T",
+   "asOf": "2026-12-16T15:36:53.951-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/NVDA",
     "tag": "Reported",
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16T15:36:53.951-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
   },
   "AMD": {
-   "price": 415.79,
-   "chg": 7.29,
-   "pct": 1.78,
-   "mcap": "681.932B",
-   "asOf": "2026-12-15",
+   "price": 458.61,
+   "chg": 42.82,
+   "pct": 10.3,
+   "mcap": "752.165B",
+   "asOf": "2026-12-16T15:36:54.369-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/AMD",
     "tag": "Reported",
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16T15:36:54.369-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
   },
   "INTC": {
-   "price": 51.32,
-   "chg": -0.54,
-   "pct": -1.04,
-   "mcap": "272.766B",
-   "asOf": "2026-12-15",
+   "price": 54.35,
+   "chg": 3.02,
+   "pct": 5.89,
+   "mcap": "288.844B",
+   "asOf": "2026-12-16T15:36:54.585-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/INTC",
     "tag": "Reported",
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16T15:36:54.585-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
   },
   "TSM": {
-   "price": 317.41,
-   "chg": -5.79,
-   "pct": -1.79,
-   "mcap": "1.646T",
-   "asOf": "2026-12-15",
+   "price": 334.92,
+   "chg": 17.5,
+   "pct": 5.51,
+   "mcap": "1.737T",
+   "asOf": "2026-12-16T15:36:54.050-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/TSM",
     "tag": "Reported",
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16T15:36:54.050-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
   },
   "ASML": {
-   "price": 1271.99,
-   "chg": 0.42,
-   "pct": 0.03,
-   "mcap": "493.72B",
-   "asOf": "2026-12-15",
+   "price": 1336.09,
+   "chg": 64.1,
+   "pct": 5.04,
+   "mcap": "518.598B",
+   "asOf": "2026-12-16T15:36:51.619-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/ASML",
     "tag": "Reported",
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16T15:36:51.619-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
   },
   "MU": {
-   "price": 743.26,
-   "chg": 3.61,
-   "pct": 0.49,
-   "mcap": "952.067B",
-   "asOf": "2026-12-15",
+   "price": 805.34,
+   "chg": 62.08,
+   "pct": 8.35,
+   "mcap": "1.032T",
+   "asOf": "2026-12-16T15:36:54.458-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/MU",
     "tag": "Reported",
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16T15:36:54.458-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
   },
   "SOXX": {
-   "price": 128.4,
-   "chg": -0.76,
-   "pct": -0.59,
+   "price": 137.81,
+   "chg": 9.41,
+   "pct": 7.33,
    "mcap": null,
-   "asOf": "2026-12-15",
+   "asOf": "2026-12-16T15:36:54.368-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/SOXX",
     "tag": "Reported",
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16T15:36:54.368-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
   },
   "CRWV": {
-   "price": 41.24,
-   "chg": 1.69,
-   "pct": 4.27,
-   "mcap": "23.153B",
-   "asOf": "2026-12-15",
+   "price": 47.34,
+   "chg": 6.1,
+   "pct": 14.79,
+   "mcap": "26.577B",
+   "asOf": "2026-12-16T15:36:54.693-0500",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/CRWV",
     "tag": "Reported",
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16T15:36:54.693-0500",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
