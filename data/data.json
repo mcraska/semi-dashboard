@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "title": "Semiconductor Industry Dashboard (v2)",
- "generatedAt": "2026-12-24T18:05:15Z",
+ "generatedAt": "2026-12-25T18:06:12Z",
  "generatedBy": "scripts/refresh.py",
  "staleDays": {
   "daily": 4,
@@ -312,7 +312,7 @@
    "label": "FRED PCU3344133441",
    "url": "https://fred.stlouisfed.org/series/PCU3344133441",
    "tag": "Confirmed",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-25",
    "cadence": "monthly",
    "note": "Pulled via fredgraph.csv; PPI is revised ~4 months after first print."
   }
@@ -842,7 +842,7 @@
     "label": "FRED PCU3344133441",
     "url": "https://fred.stlouisfed.org/series/PCU3344133441",
     "tag": "Rule",
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "cadence": "monthly",
     "note": "Rule: <5% low, ≥15% high"
    }
@@ -946,12 +946,12 @@
    "chg": 1.02,
    "pct": 0.72,
    "mcap": "3.404T",
-   "asOf": "2026-12-24T13:00:00.000-0500",
+   "asOf": "2026-12-24",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/NVDA",
     "tag": "Reported",
-    "asOf": "2026-12-24T13:00:00.000-0500",
+    "asOf": "2026-12-24",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
@@ -961,12 +961,12 @@
    "chg": -6.52,
    "pct": -1.34,
    "mcap": "789.046B",
-   "asOf": "2026-12-24T13:00:00.000-0500",
+   "asOf": "2026-12-24",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/AMD",
     "tag": "Reported",
-    "asOf": "2026-12-24T13:00:00.000-0500",
+    "asOf": "2026-12-24",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
@@ -976,12 +976,12 @@
    "chg": -0.93,
    "pct": -1.6,
    "mcap": "303.327B",
-   "asOf": "2026-12-24T13:00:00.000-0500",
+   "asOf": "2026-12-24",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/INTC",
     "tag": "Reported",
-    "asOf": "2026-12-24T13:00:00.000-0500",
+    "asOf": "2026-12-24",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
@@ -991,12 +991,12 @@
    "chg": -1.74,
    "pct": -0.5,
    "mcap": "1.805T",
-   "asOf": "2026-12-24T13:00:00.000-0500",
+   "asOf": "2026-12-24",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/TSM",
     "tag": "Reported",
-    "asOf": "2026-12-24T13:00:00.000-0500",
+    "asOf": "2026-12-24",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
@@ -1006,12 +1006,12 @@
    "chg": -20.47,
    "pct": -1.5,
    "mcap": "521.88B",
-   "asOf": "2026-12-24T13:00:00.000-0500",
+   "asOf": "2026-12-24",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/ASML",
     "tag": "Reported",
-    "asOf": "2026-12-24T13:00:00.000-0500",
+    "asOf": "2026-12-24",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
@@ -1021,12 +1021,12 @@
    "chg": -10.84,
    "pct": -1.41,
    "mcap": "859.513B",
-   "asOf": "2026-12-24T13:00:00.000-0500",
+   "asOf": "2026-12-24",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/MU",
     "tag": "Reported",
-    "asOf": "2026-12-24T13:00:00.000-0500",
+    "asOf": "2026-12-24",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
@@ -1036,12 +1036,12 @@
    "chg": -1.37,
    "pct": -0.96,
    "mcap": null,
-   "asOf": "2026-12-24T13:00:00.000-0500",
+   "asOf": "2026-12-24",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/SOXX",
     "tag": "Reported",
-    "asOf": "2026-12-24T13:00:00.000-0500",
+    "asOf": "2026-12-24",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
@@ -1051,12 +1051,12 @@
    "chg": 1.31,
    "pct": 2.35,
    "mcap": "32.029B",
-   "asOf": "2026-12-24T13:00:00.000-0500",
+   "asOf": "2026-12-24",
    "src": {
     "label": "CNBC quote service",
     "url": "https://www.cnbc.com/quotes/CRWV",
     "tag": "Reported",
-    "asOf": "2026-12-24T13:00:00.000-0500",
+    "asOf": "2026-12-24",
     "cadence": "daily",
     "note": "Regular-session last; server-side fetch"
    }
@@ -1084,66 +1084,66 @@
    "source": "FRED",
    "status": "ok",
    "detail": "PCU3344133441 through 2026-11 = 88.953",
-   "at": "2026-12-24T18:05:15Z"
+   "at": "2026-12-25T18:06:12Z"
   },
   {
    "source": "SIA",
    "status": "ok",
    "detail": "latest 2026-10 $182.7B; no new release",
-   "at": "2026-12-24T18:05:15Z"
+   "at": "2026-12-25T18:06:12Z"
   },
   {
    "source": "TSMC",
    "status": "ok",
    "detail": "EDGAR 6-K latest 2026-11",
-   "at": "2026-12-24T18:05:15Z"
+   "at": "2026-12-25T18:06:12Z"
   },
   {
    "source": "Quotes",
    "status": "ok",
    "detail": "8/8 updated",
-   "at": "2026-12-24T18:05:15Z"
+   "at": "2026-12-25T18:06:12Z"
   },
   {
    "source": "PCDS",
    "status": "ok",
    "detail": "sources older (2026-09-21) than stored 2026-10-09; kept",
-   "at": "2026-12-24T18:05:15Z"
+   "at": "2026-12-25T18:06:12Z"
   },
   {
    "source": "Capex/EDGAR",
    "status": "ok",
    "detail": "4/4 companies",
-   "at": "2026-12-24T18:05:15Z"
+   "at": "2026-12-25T18:06:12Z"
   },
   {
    "source": "SOXX AUM",
    "status": "ok",
-   "detail": "$0.0B as of 2026-12-23",
-   "at": "2026-12-24T18:05:15Z"
+   "detail": "$0.0B as of 2026-12-24",
+   "at": "2026-12-25T18:06:12Z"
   },
   {
    "source": "TW orders",
    "status": "ok",
    "detail": "CSV latest 2026-11 not newer than stored 2026-11; kept",
-   "at": "2026-12-24T18:05:15Z"
+   "at": "2026-12-25T18:06:12Z"
   },
   {
    "source": "TrendForce",
    "status": "ok",
    "detail": "3/3 cells",
-   "at": "2026-12-24T18:05:15Z"
+   "at": "2026-12-25T18:06:12Z"
   }
  ],
  "aum": {
   "SOXX": {
    "valueB": 0.0,
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "src": {
     "label": "iShares SOXX fund page",
     "url": "https://www.ishares.com/us/products/239705/ishares-phlx-semiconductor-etf",
     "tag": "Confirmed",
-    "asOf": "2026-12-23",
+    "asOf": "2026-12-24",
     "cadence": "daily",
     "note": "Net assets of fund"
    }
